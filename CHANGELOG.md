@@ -1,6 +1,7 @@
 ## 12.0.8
 
 * Updates associated with base library updates (no significant behavior change).
+* Replaced the deprecated `package:flutter/material.dart` import in the example with `package:material_ui/material_ui.dart`.
 
 ## 12.0.7
 
