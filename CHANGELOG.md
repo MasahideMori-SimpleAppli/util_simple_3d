@@ -1,9 +1,9 @@
-## 12.0.9
+## 12.0.9 - 2027-01-01
 
 * Added an Agent Skill for AI coding assistants (`skills/util-simple-3d-geometry`).
 * Fixed the description of the direction of `UtilSp3dGeometry.capsule`.
 
-## 12.0.8
+## 12.0.8 - 2027-01-01
 
 * Updates associated with base library updates (no significant behavior change).
 * Replaced the deprecated `package:flutter/material.dart` import in the example with `package:material_ui/material_ui.dart`.
