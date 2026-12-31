@@ -1,6 +1,7 @@
 ## 12.0.9
 
 * Added an Agent Skill for AI coding assistants (`skills/util-simple-3d-geometry`).
+* Fixed the description of the direction of `UtilSp3dGeometry.capsule`.
 
 ## 12.0.8
 

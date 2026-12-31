@@ -590,11 +590,11 @@ class UtilSp3dGeometry {
     return [topVertices, bottomVertices];
   }
 
-  /// (en)Generates a capsule extending in the z direction with respect the (0,0,0) point.
+  /// (en)Generates a capsule extending in the -y direction with respect to the (0,0,0) point.
   /// This approximates a circle with a triangle, not a true circle.
   /// Even at 360 degrees, the start and end points of the circumference are not connected.
   ///
-  /// (ja)(0,0,0)点を中心としてz方向に伸びたカプセルを生成します。
+  /// (ja)(0,0,0)点から-y方向に伸びたカプセルを生成します。
   /// これは真の円ではなく、三角形で円を近似します。
   /// 360度の場合でも、円周の始点と終点はつながっていません。
   ///
