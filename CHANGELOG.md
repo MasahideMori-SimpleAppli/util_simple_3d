@@ -1,3 +1,7 @@
+## 12.0.9
+
+* Added an Agent Skill for AI coding assistants (`skills/util-simple-3d-geometry`).
+
 ## 12.0.8
 
 * Updates associated with base library updates (no significant behavior change).

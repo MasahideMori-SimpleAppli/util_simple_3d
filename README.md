@@ -97,6 +97,14 @@ objs.addAll(UtilSp3dCommonParts.worldMeshes(255));
 ```
 ![Coordinate arrows and world meshes](https://raw.githubusercontent.com/MasahideMori-SimpleAppli/simple_3d_images/main/UtilSp3dCommonParts/coordinateArrows_and_worldMeshes.png)
 
+## Agent Skills
+This package bundles an Agent Skill (`skills/util-simple-3d-geometry/`) so AI coding assistants can use this package correctly.
+
+After adding `util_simple_3d` to your `pubspec.yaml`, run this in your project to install it:
+```bash
+dart run skills@ get -p util_simple_3d
+```
+
 ## Support
 If you need paid support for any reason, please contact my company.  
 This package is developed by me personally, but may be supported via the company.  
